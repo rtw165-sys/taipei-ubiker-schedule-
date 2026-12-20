@@ -8,6 +8,16 @@
 - 僅保留營業中站點（`act == "1"`），並自動移除空值與重複資料。
 - 寫入 `ubikeV2.db` 的 `taipei` 資料表，以 `(mday, updateTime, sno)` 作為複合主鍵並搭配 `INSERT OR IGNORE` 避免重複寫入。
 
+## 資料預覽
+
+> 本專案為背景排程爬蟲（無 GUI 介面），以下圖片為以唯讀方式讀取實際 `ubikeV2.db` 所產生的資料狀態與統計概覽。
+
+### 資料庫狀態與最新寫入預覽
+![資料庫狀態與最新寫入預覽](docs/screenshots/01-database-preview.png)
+
+### 各行政區站點與時間軸統計概覽
+![各行政區站點與時間軸統計概覽](docs/screenshots/02-data-overview.png)
+
 ## 專案結構
 
 - `get_ubike.py`：YouBike 2.0 定時抓取與 SQLite 寫入主程式。
